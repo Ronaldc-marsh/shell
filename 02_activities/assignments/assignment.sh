@@ -1,6 +1,6 @@
 #!/bin/bash
 set -x
-
+# Test
 ############################################
 # DSI CONSULTING INC. Project setup script #
 ############################################
